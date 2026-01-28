@@ -1,6 +1,6 @@
 # Piperack Skills
 
-This repository contains skills for working with [Piperack](https://github.com/pipe-rack/piperack).
+This repository contains [AI agent skills](https://skills.sh) for working with [Piperack](https://github.com/carlos/piperack). These skills work with Gemini, Claude, Cursor, and other agents.
 
 ## Installation
 
@@ -32,4 +32,4 @@ To create a new skill in this repository:
 2.  Add a `SKILL.md` file with the skill definition.
 3.  Add any assets or references in `assets/` and `references/` subdirectories.
 
-See [Gemini CLI Skills Documentation](https://ai.google.dev/gemini-api/docs/cli/skills) for more details.
+See [skills.sh](https://skills.sh) for more details.
