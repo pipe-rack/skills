@@ -1,0 +1,28 @@
+# Piperack Configuration
+# Documentation: https://github.com/pipe-rack/piperack/blob/main/docs/configuration.md
+
+# Global settings
+# max_lines = 10000
+# symbols = true
+# log_file = "logs/{name}.log"
+
+# Define your processes below
+
+# Example 1: A backend service
+# [[process]]
+# name = "api"
+# cmd = "npm run start:api"
+# env = { PORT = "3000" }
+# ready_check = { tcp = 3000 }
+
+# Example 2: A frontend dev server
+# [[process]]
+# name = "web"
+# cmd = "npm run start:web"
+# depends_on = ["api"]
+
+# Example 3: A database container
+# [[process]]
+# name = "db"
+# cmd = "docker-compose up db"
+# ready_check = { tcp = 5432 }
